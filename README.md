@@ -2,6 +2,14 @@
 
 Proyecto FastAPI para registrar, consultar, actualizar y eliminar aprendices en MongoDB. Incluye un cliente de consola (`src/views/view.py`) que consume la API.
 
+# T1 - PyFastAPI
+
+🚀 **API desplegada:** [https://t1-pyfastapi-1-gogc.onrender.com](https://t1-pyfastapi-1-gogc.onrender.com)
+
+📚 **Documentación Swagger:** [Ver documentación de la API](https://t1-pyfastapi-1-gogc.onrender.com/docs)
+
+---
+
 ## 1. Abrir el proyecto
 
 Abre en VS Code la carpeta que contiene `requirements.txt` y `src`.
